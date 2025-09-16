@@ -1,0 +1,1 @@
+{"version":3,"file":"stripe-webhooks.d.ts","sourceRoot":"","sources":["../stripe-webhooks.ts"],"names":[],"mappings":"AAAA;;;GAGG;AAGH,OAAO,KAAK,EAAE,OAAO,EAAgC,MAAM,oBAAoB,CAAC;AA8MhF;;GAEG;AACH,QAAA,MAAM,OAAO,EAAE,OA4Id,CAAC;AAEF,OAAO,EAAE,OAAO,EAAE,CAAC"}
